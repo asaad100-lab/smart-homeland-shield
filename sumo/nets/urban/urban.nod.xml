@@ -1,0 +1,12 @@
+<nodes>
+  <node id="U0" x="0" y="0" type="priority"/>
+  <node id="U1" x="1333.33" y="0" type="traffic_light"/>
+  <node id="U2" x="2666.67" y="0" type="traffic_light"/>
+  <node id="U3" x="4000" y="0" type="traffic_light"/>
+  <node id="U4" x="5333.33" y="0" type="traffic_light"/>
+  <node id="U5" x="6666.67" y="0" type="traffic_light"/>
+  <node id="U6" x="8000" y="0" type="traffic_light"/>
+  <node id="U7" x="9333.33" y="0" type="traffic_light"/>
+  <node id="U8" x="10666.7" y="0" type="traffic_light"/>
+  <node id="U9" x="12000" y="0" type="priority"/>
+</nodes>

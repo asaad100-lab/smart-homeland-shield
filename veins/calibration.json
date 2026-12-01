@@ -1,0 +1,15 @@
+{
+  "alpha": 2.0,
+  "frame_bytes": 64,
+  "note": "reception fraction of 64 B frames at reference range R, two-beacon static test, Veins 5.4 SimplePathlossModel alpha=2, noiseFloor -98 dBm, 6 Mbps",
+  "ble": {
+    "txPower_mW": 4.575,
+    "reception_at_R": 0.454,
+    "R_m": 275
+  },
+  "subghz": {
+    "txPower_mW": 757.103,
+    "reception_at_R": 0.591,
+    "R_m": 3500
+  }
+}

@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-11-30T09:01:09.597161+02:00 by Eclipse SUMO netconvert 1.28.0
+<netconvertConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/netconvertConfiguration.xsd">
+
+    <input>
+        <node-files value="/home/sandbox/shield/sumo/nets/urban/urban.nod.xml"/>
+        <edge-files value="/home/sandbox/shield/sumo/nets/urban/urban.edg.xml"/>
+    </input>
+
+    <output>
+        <output-file value="/home/sandbox/shield/sumo/nets/urban/urban.net.xml"/>
+    </output>
+
+    <tls_building>
+        <tls.cycle.time value="90"/>
+        <tls.default-type value="static"/>
+    </tls_building>
+
+    <junctions>
+        <no-internal-links value="true"/>
+        <no-turnarounds value="true"/>
+        <junctions.corner-detail value="0"/>
+    </junctions>
+
+</netconvertConfiguration>
+-->
+
+<net version="1.20" limitTurnSpeed="5.50" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/net_file.xsd">
+
+    <location netOffset="0.00,0.00" convBoundary="0.00,0.00,12000.00,0.00" origBoundary="0.00,0.00,12000.00,0.00" projParameter="!"/>
+
+    <edge id="B0" from="U1" to="U0" priority="1">
+        <lane id="B0_0" index="0" speed="16.67" length="1333.33" shape="1333.33,4.80 0.00,4.80"/>
+        <lane id="B0_1" index="1" speed="16.67" length="1333.33" shape="1333.33,1.60 0.00,1.60"/>
+    </edge>
+    <edge id="B1" from="U2" to="U1" priority="1">
+        <lane id="B1_0" index="0" speed="16.67" length="1333.34" shape="2666.67,4.80 1333.33,4.80"/>
+        <lane id="B1_1" index="1" speed="16.67" length="1333.34" shape="2666.67,1.60 1333.33,1.60"/>
+    </edge>
+    <edge id="B2" from="U3" to="U2" priority="1">
+        <lane id="B2_0" index="0" speed="16.67" length="1333.33" shape="4000.00,4.80 2666.67,4.80"/>
+        <lane id="B2_1" index="1" speed="16.67" length="1333.33" shape="4000.00,1.60 2666.67,1.60"/>
+    </edge>
+    <edge id="B3" from="U4" to="U3" priority="1">
+        <lane id="B3_0" index="0" speed="16.67" length="1333.33" shape="5333.33,4.80 4000.00,4.80"/>
+        <lane id="B3_1" index="1" speed="16.67" length="1333.33" shape="5333.33,1.60 4000.00,1.60"/>
+    </edge>
+    <edge id="B4" from="U5" to="U4" priority="1">
+        <lane id="B4_0" index="0" speed="16.67" length="1333.34" shape="6666.67,4.80 5333.33,4.80"/>
+        <lane id="B4_1" index="1" speed="16.67" length="1333.34" shape="6666.67,1.60 5333.33,1.60"/>
+    </edge>
+    <edge id="B5" from="U6" to="U5" priority="1">
+        <lane id="B5_0" index="0" speed="16.67" length="1333.33" shape="8000.00,4.80 6666.67,4.80"/>
+        <lane id="B5_1" index="1" speed="16.67" length="1333.33" shape="8000.00,1.60 6666.67,1.60"/>
+    </edge>
+    <edge id="B6" from="U7" to="U6" priority="1">
+        <lane id="B6_0" index="0" speed="16.67" length="1333.33" shape="9333.33,4.80 8000.00,4.80"/>
+        <lane id="B6_1" index="1" speed="16.67" length="1333.33" shape="9333.33,1.60 8000.00,1.60"/>
+    </edge>
+    <edge id="B7" from="U8" to="U7" priority="1">
+        <lane id="B7_0" index="0" speed="16.67" length="1333.37" shape="10666.70,4.80 9333.33,4.80"/>
+        <lane id="B7_1" index="1" speed="16.67" length="1333.37" shape="10666.70,1.60 9333.33,1.60"/>
+    </edge>
+    <edge id="B8" from="U9" to="U8" priority="1">
+        <lane id="B8_0" index="0" speed="16.67" length="1333.30" shape="12000.00,4.80 10666.70,4.80"/>
+        <lane id="B8_1" index="1" speed="16.67" length="1333.30" shape="12000.00,1.60 10666.70,1.60"/>
+    </edge>
+    <edge id="F0" from="U0" to="U1" priority="1">
+        <lane id="F0_0" index="0" speed="16.67" length="1333.33" shape="0.00,-4.80 1333.33,-4.80"/>
+        <lane id="F0_1" index="1" speed="16.67" length="1333.33" shape="0.00,-1.60 1333.33,-1.60"/>
+    </edge>
+    <edge id="F1" from="U1" to="U2" priority="1">
+        <lane id="F1_0" index="0" speed="16.67" length="1333.34" shape="1333.33,-4.80 2666.67,-4.80"/>
+        <lane id="F1_1" index="1" speed="16.67" length="1333.34" shape="1333.33,-1.60 2666.67,-1.60"/>
+    </edge>
+    <edge id="F2" from="U2" to="U3" priority="1">
+        <lane id="F2_0" index="0" speed="16.67" length="1333.33" shape="2666.67,-4.80 4000.00,-4.80"/>
+        <lane id="F2_1" index="1" speed="16.67" length="1333.33" shape="2666.67,-1.60 4000.00,-1.60"/>
+    </edge>
+    <edge id="F3" from="U3" to="U4" priority="1">
+        <lane id="F3_0" index="0" speed="16.67" length="1333.33" shape="4000.00,-4.80 5333.33,-4.80"/>
+        <lane id="F3_1" index="1" speed="16.67" length="1333.33" shape="4000.00,-1.60 5333.33,-1.60"/>
+    </edge>
+    <edge id="F4" from="U4" to="U5" priority="1">
+        <lane id="F4_0" index="0" speed="16.67" length="1333.34" shape="5333.33,-4.80 6666.67,-4.80"/>
+        <lane id="F4_1" index="1" speed="16.67" length="1333.34" shape="5333.33,-1.60 6666.67,-1.60"/>
+    </edge>
+    <edge id="F5" from="U5" to="U6" priority="1">
+        <lane id="F5_0" index="0" speed="16.67" length="1333.33" shape="6666.67,-4.80 8000.00,-4.80"/>
+        <lane id="F5_1" index="1" speed="16.67" length="1333.33" shape="6666.67,-1.60 8000.00,-1.60"/>
+    </edge>
+    <edge id="F6" from="U6" to="U7" priority="1">
+        <lane id="F6_0" index="0" speed="16.67" length="1333.33" shape="8000.00,-4.80 9333.33,-4.80"/>
+        <lane id="F6_1" index="1" speed="16.67" length="1333.33" shape="8000.00,-1.60 9333.33,-1.60"/>
+    </edge>
+    <edge id="F7" from="U7" to="U8" priority="1">
+        <lane id="F7_0" index="0" speed="16.67" length="1333.37" shape="9333.33,-4.80 10666.70,-4.80"/>
+        <lane id="F7_1" index="1" speed="16.67" length="1333.37" shape="9333.33,-1.60 10666.70,-1.60"/>
+    </edge>
+    <edge id="F8" from="U8" to="U9" priority="1">
+        <lane id="F8_0" index="0" speed="16.67" length="1333.30" shape="10666.70,-4.80 12000.00,-4.80"/>
+        <lane id="F8_1" index="1" speed="16.67" length="1333.30" shape="10666.70,-1.60 12000.00,-1.60"/>
+    </edge>
+
+    <tlLogic id="U1" type="static" programID="0" offset="0">
+        <phase duration="81" state="GGGG"/>
+        <phase duration="4"  state="yyyy"/>
+        <phase duration="5"  state="rrrr"/>
+    </tlLogic>
+    <tlLogic id="U2" type="static" programID="0" offset="0">
+        <phase duration="81" state="GGGG"/>
+        <phase duration="4"  state="yyyy"/>
+        <phase duration="5"  state="rrrr"/>
+    </tlLogic>
+    <tlLogic id="U3" type="static" programID="0" offset="0">
+        <phase duration="81" state="GGGG"/>
+        <phase duration="4"  state="yyyy"/>
+        <phase duration="5"  state="rrrr"/>
+    </tlLogic>
+    <tlLogic id="U4" type="static" programID="0" offset="0">
+        <phase duration="81" state="GGGG"/>
+        <phase duration="4"  state="yyyy"/>
+        <phase duration="5"  state="rrrr"/>
+    </tlLogic>
+    <tlLogic id="U5" type="static" programID="0" offset="0">
+        <phase duration="81" state="GGGG"/>
+        <phase duration="4"  state="yyyy"/>
+        <phase duration="5"  state="rrrr"/>
+    </tlLogic>
+    <tlLogic id="U6" type="static" programID="0" offset="0">
+        <phase duration="81" state="GGGG"/>
+        <phase duration="4"  state="yyyy"/>
+        <phase duration="5"  state="rrrr"/>
+    </tlLogic>
+    <tlLogic id="U7" type="static" programID="0" offset="0">
+        <phase duration="81" state="GGGG"/>
+        <phase duration="4"  state="yyyy"/>
+        <phase duration="5"  state="rrrr"/>
+    </tlLogic>
+    <tlLogic id="U8" type="static" programID="0" offset="0">
+        <phase duration="81" state="GGGG"/>
+        <phase duration="4"  state="yyyy"/>
+        <phase duration="5"  state="rrrr"/>
+    </tlLogic>
+
+    <junction id="U0" type="dead_end" x="0.00" y="0.00" incLanes="B0_0 B0_1" intLanes="" shape="0.00,0.00 0.00,6.40 0.00,0.00"/>
+    <junction id="U1" type="traffic_light" x="1333.33" y="0.00" incLanes="B1_0 B1_1 F0_0 F0_1" intLanes="" shape="1333.33,6.40 1333.33,-6.40 1333.33,6.40">
+        <request index="0" response="0000" foes="0000"/>
+        <request index="1" response="0000" foes="0000"/>
+        <request index="2" response="0000" foes="0000"/>
+        <request index="3" response="0000" foes="0000"/>
+    </junction>
+    <junction id="U2" type="traffic_light" x="2666.67" y="0.00" incLanes="B2_0 B2_1 F1_0 F1_1" intLanes="" shape="2666.67,6.40 2666.67,-6.40 2666.67,6.40">
+        <request index="0" response="0000" foes="0000"/>
+        <request index="1" response="0000" foes="0000"/>
+        <request index="2" response="0000" foes="0000"/>
+        <request index="3" response="0000" foes="0000"/>
+    </junction>
+    <junction id="U3" type="traffic_light" x="4000.00" y="0.00" incLanes="B3_0 B3_1 F2_0 F2_1" intLanes="" shape="4000.00,6.40 4000.00,-6.40 4000.00,6.40">
+        <request index="0" response="0000" foes="0000"/>
+        <request index="1" response="0000" foes="0000"/>
+        <request index="2" response="0000" foes="0000"/>
+        <request index="3" response="0000" foes="0000"/>
+    </junction>
+    <junction id="U4" type="traffic_light" x="5333.33" y="0.00" incLanes="B4_0 B4_1 F3_0 F3_1" intLanes="" shape="5333.33,6.40 5333.33,-6.40 5333.33,6.40">
+        <request index="0" response="0000" foes="0000"/>
+        <request index="1" response="0000" foes="0000"/>
+        <request index="2" response="0000" foes="0000"/>
+        <request index="3" response="0000" foes="0000"/>
+    </junction>
+    <junction id="U5" type="traffic_light" x="6666.67" y="0.00" incLanes="B5_0 B5_1 F4_0 F4_1" intLanes="" shape="6666.67,6.40 6666.67,-6.40 6666.67,6.40">
+        <request index="0" response="0000" foes="0000"/>
+        <request index="1" response="0000" foes="0000"/>
+        <request index="2" response="0000" foes="0000"/>
+        <request index="3" response="0000" foes="0000"/>
+    </junction>
+    <junction id="U6" type="traffic_light" x="8000.00" y="0.00" incLanes="B6_0 B6_1 F5_0 F5_1" intLanes="" shape="8000.00,6.40 8000.00,-6.40 8000.00,6.40">
+        <request index="0" response="0000" foes="0000"/>
+        <request index="1" response="0000" foes="0000"/>
+        <request index="2" response="0000" foes="0000"/>
+        <request index="3" response="0000" foes="0000"/>
+    </junction>
+    <junction id="U7" type="traffic_light" x="9333.33" y="0.00" incLanes="B7_0 B7_1 F6_0 F6_1" intLanes="" shape="9333.33,6.40 9333.33,-6.40 9333.33,6.40">
+        <request index="0" response="0000" foes="0000"/>
+        <request index="1" response="0000" foes="0000"/>
+        <request index="2" response="0000" foes="0000"/>
+        <request index="3" response="0000" foes="0000"/>
+    </junction>
+    <junction id="U8" type="traffic_light" x="10666.70" y="0.00" incLanes="B8_0 B8_1 F7_0 F7_1" intLanes="" shape="10666.70,6.40 10666.70,-6.40 10666.70,6.40">
+        <request index="0" response="0000" foes="0000"/>
+        <request index="1" response="0000" foes="0000"/>
+        <request index="2" response="0000" foes="0000"/>
+        <request index="3" response="0000" foes="0000"/>
+    </junction>
+    <junction id="U9" type="dead_end" x="12000.00" y="0.00" incLanes="F8_0 F8_1" intLanes="" shape="12000.00,0.00 12000.00,-6.40 12000.00,0.00"/>
+
+    <connection from="B1" to="B0" fromLane="0" toLane="0" tl="U1" linkIndex="0" dir="s" state="O"/>
+    <connection from="B1" to="B0" fromLane="1" toLane="1" tl="U1" linkIndex="1" dir="s" state="O"/>
+    <connection from="B2" to="B1" fromLane="0" toLane="0" tl="U2" linkIndex="0" dir="s" state="O"/>
+    <connection from="B2" to="B1" fromLane="1" toLane="1" tl="U2" linkIndex="1" dir="s" state="O"/>
+    <connection from="B3" to="B2" fromLane="0" toLane="0" tl="U3" linkIndex="0" dir="s" state="O"/>
+    <connection from="B3" to="B2" fromLane="1" toLane="1" tl="U3" linkIndex="1" dir="s" state="O"/>
+    <connection from="B4" to="B3" fromLane="0" toLane="0" tl="U4" linkIndex="0" dir="s" state="O"/>
+    <connection from="B4" to="B3" fromLane="1" toLane="1" tl="U4" linkIndex="1" dir="s" state="O"/>
+    <connection from="B5" to="B4" fromLane="0" toLane="0" tl="U5" linkIndex="0" dir="s" state="O"/>
+    <connection from="B5" to="B4" fromLane="1" toLane="1" tl="U5" linkIndex="1" dir="s" state="O"/>
+    <connection from="B6" to="B5" fromLane="0" toLane="0" tl="U6" linkIndex="0" dir="s" state="O"/>
+    <connection from="B6" to="B5" fromLane="1" toLane="1" tl="U6" linkIndex="1" dir="s" state="O"/>
+    <connection from="B7" to="B6" fromLane="0" toLane="0" tl="U7" linkIndex="0" dir="s" state="O"/>
+    <connection from="B7" to="B6" fromLane="1" toLane="1" tl="U7" linkIndex="1" dir="s" state="O"/>
+    <connection from="B8" to="B7" fromLane="0" toLane="0" tl="U8" linkIndex="0" dir="s" state="O"/>
+    <connection from="B8" to="B7" fromLane="1" toLane="1" tl="U8" linkIndex="1" dir="s" state="O"/>
+    <connection from="F0" to="F1" fromLane="0" toLane="0" tl="U1" linkIndex="2" dir="s" state="O"/>
+    <connection from="F0" to="F1" fromLane="1" toLane="1" tl="U1" linkIndex="3" dir="s" state="O"/>
+    <connection from="F1" to="F2" fromLane="0" toLane="0" tl="U2" linkIndex="2" dir="s" state="O"/>
+    <connection from="F1" to="F2" fromLane="1" toLane="1" tl="U2" linkIndex="3" dir="s" state="O"/>
+    <connection from="F2" to="F3" fromLane="0" toLane="0" tl="U3" linkIndex="2" dir="s" state="O"/>
+    <connection from="F2" to="F3" fromLane="1" toLane="1" tl="U3" linkIndex="3" dir="s" state="O"/>
+    <connection from="F3" to="F4" fromLane="0" toLane="0" tl="U4" linkIndex="2" dir="s" state="O"/>
+    <connection from="F3" to="F4" fromLane="1" toLane="1" tl="U4" linkIndex="3" dir="s" state="O"/>
+    <connection from="F4" to="F5" fromLane="0" toLane="0" tl="U5" linkIndex="2" dir="s" state="O"/>
+    <connection from="F4" to="F5" fromLane="1" toLane="1" tl="U5" linkIndex="3" dir="s" state="O"/>
+    <connection from="F5" to="F6" fromLane="0" toLane="0" tl="U6" linkIndex="2" dir="s" state="O"/>
+    <connection from="F5" to="F6" fromLane="1" toLane="1" tl="U6" linkIndex="3" dir="s" state="O"/>
+    <connection from="F6" to="F7" fromLane="0" toLane="0" tl="U7" linkIndex="2" dir="s" state="O"/>
+    <connection from="F6" to="F7" fromLane="1" toLane="1" tl="U7" linkIndex="3" dir="s" state="O"/>
+    <connection from="F7" to="F8" fromLane="0" toLane="0" tl="U8" linkIndex="2" dir="s" state="O"/>
+    <connection from="F7" to="F8" fromLane="1" toLane="1" tl="U8" linkIndex="3" dir="s" state="O"/>
+
+</net>

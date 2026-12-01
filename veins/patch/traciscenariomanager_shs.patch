@@ -1,0 +1,64 @@
+--- TraCIScenarioManager.cc.orig	2026-11-30 09:08:18.532515870 +0200
++++ TraCIScenarioManager.cc	2026-11-30 09:08:18.569569091 +0200
+@@ -535,6 +535,31 @@
+ 
+     if (hosts.find(nodeId) != hosts.end()) throw cRuntimeError("tried adding duplicate module");
+ 
++    // --- Shield patch: deterministic equipment from a file "vehicleId u" (env SHS_EQUIP_FILE): equipped iff u < penetrationRate
++    {
++        static std::map<std::string, double> uMap;
++        static bool uLoaded = false;
++        if (!uLoaded) {
++            uLoaded = true;
++            const char* fn = getenv("SHS_EQUIP_FILE");
++            if (fn) {
++                std::ifstream in(fn);
++                std::string id; double u;
++                while (in >> id >> u) uMap[id] = u;
++            }
++        }
++        if (!uMap.empty()) {
++            auto it = uMap.find(nodeId);
++            double u = (it == uMap.end()) ? 2.0 : it->second;
++            if (u >= penetrationRate) {
++                unEquippedHosts.insert(nodeId);
++                return;
++            }
++            goto shield_equipped;
++        }
++    }
++    // --- end Shield patch
++    {
+     double option1 = hosts.size() / (hosts.size() + unEquippedHosts.size() + 1.0);
+     double option2 = (hosts.size() + 1) / (hosts.size() + unEquippedHosts.size() + 1.0);
+ 
+@@ -542,6 +567,8 @@
+         unEquippedHosts.insert(nodeId);
+         return;
+     }
++    }
++shield_equipped:
+ 
+     int32_t nodeVectorIndex = nextNodeVectorIndex++;
+ 
+@@ -639,7 +666,9 @@
+ 
+     EV_DEBUG << "Triggering TraCI server simulation advance to t=" << simTime() << endl;
+ 
+-    simtime_t targetTime = simTime();
++    // Shield patch: SUMO was started from a saved state at time SHS_T0; OMNeT time 0 corresponds to SUMO time SHS_T0
++    static double shsT0 = getenv("SHS_T0") ? atof(getenv("SHS_T0")) : 0.0;
++    simtime_t targetTime = simTime() + shsT0;
+ 
+     emit(traciTimestepBeginSignal, targetTime);
+ 
+@@ -930,7 +959,8 @@
+             buf >> serverTimestep;
+             EV_DEBUG << "TraCI reports current time step as " << serverTimestep << " s." << endl;
+             simtime_t omnetTimestep = simTime();
+-            ASSERT(omnetTimestep == serverTimestep);
++            static double shsT0b = getenv("SHS_T0") ? atof(getenv("SHS_T0")) : 0.0;
++            ASSERT(omnetTimestep + shsT0b == serverTimestep);
+         }
+         else if (variable1_resp == VAR_COLLIDING_VEHICLES_IDS) {
+             uint8_t varType;

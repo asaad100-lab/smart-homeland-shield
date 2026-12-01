@@ -1,0 +1,1080 @@
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 1, "group": "X1", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 1, "group": "X1", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 1, "group": "X1", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 1, "group": "X1", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 2, "group": "X1", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 2, "group": "X1", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 2, "group": "X1", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 2, "group": "X1", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 3, "group": "X1", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 3, "group": "X1", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 3, "group": "X1", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 3, "group": "X1", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 4, "group": "X1", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 4, "group": "X1", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 4, "group": "X1", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 4, "group": "X1", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 5, "group": "X1", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 5, "group": "X1", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 5, "group": "X1", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 5, "group": "X1", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 6, "group": "X1", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 6, "group": "X1", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 6, "group": "X1", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 6, "group": "X1", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 7, "group": "X1", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 7, "group": "X1", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 7, "group": "X1", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 7, "group": "X1", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 8, "group": "X1", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 8, "group": "X1", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 8, "group": "X1", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 8, "group": "X1", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 9, "group": "X1", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 9, "group": "X1", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 9, "group": "X1", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 9, "group": "X1", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 10, "group": "X1", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 10, "group": "X1", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 10, "group": "X1", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 10, "group": "X1", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 11, "group": "X1", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 11, "group": "X1", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 11, "group": "X1", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 11, "group": "X1", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 12, "group": "X1", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 12, "group": "X1", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 12, "group": "X1", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 12, "group": "X1", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 13, "group": "X1", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 13, "group": "X1", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 13, "group": "X1", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 13, "group": "X1", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 14, "group": "X1", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 14, "group": "X1", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 14, "group": "X1", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 14, "group": "X1", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 15, "group": "X1", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 15, "group": "X1", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 15, "group": "X1", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 15, "group": "X1", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 16, "group": "X1", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 16, "group": "X1", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 16, "group": "X1", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 16, "group": "X1", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 17, "group": "X1", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 17, "group": "X1", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 17, "group": "X1", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 17, "group": "X1", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 18, "group": "X1", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 18, "group": "X1", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 18, "group": "X1", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 18, "group": "X1", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 19, "group": "X1", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 19, "group": "X1", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 19, "group": "X1", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 19, "group": "X1", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 20, "group": "X1", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 20, "group": "X1", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 20, "group": "X1", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 20, "group": "X1", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 21, "group": "X1", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 21, "group": "X1", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 21, "group": "X1", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 21, "group": "X1", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 22, "group": "X1", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 22, "group": "X1", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 22, "group": "X1", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 22, "group": "X1", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 23, "group": "X1", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 23, "group": "X1", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 23, "group": "X1", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 23, "group": "X1", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 24, "group": "X1", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 24, "group": "X1", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 24, "group": "X1", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 24, "group": "X1", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 25, "group": "X1", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 25, "group": "X1", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 25, "group": "X1", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 25, "group": "X1", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 26, "group": "X1", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 26, "group": "X1", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 26, "group": "X1", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 26, "group": "X1", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 27, "group": "X1", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 27, "group": "X1", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 27, "group": "X1", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 27, "group": "X1", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 28, "group": "X1", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 28, "group": "X1", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 28, "group": "X1", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 28, "group": "X1", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 29, "group": "X1", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 29, "group": "X1", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 29, "group": "X1", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 29, "group": "X1", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 30, "group": "X1", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 30, "group": "X1", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 30, "group": "X1", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 30, "group": "X1", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 1, "group": "X2", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 1, "group": "X2", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 1, "group": "X2", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 1, "group": "X2", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 2, "group": "X2", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 2, "group": "X2", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 2, "group": "X2", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 2, "group": "X2", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 3, "group": "X2", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 3, "group": "X2", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 3, "group": "X2", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 3, "group": "X2", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 4, "group": "X2", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 4, "group": "X2", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 4, "group": "X2", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 4, "group": "X2", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 5, "group": "X2", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 5, "group": "X2", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 5, "group": "X2", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 5, "group": "X2", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 6, "group": "X2", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 6, "group": "X2", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 6, "group": "X2", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 6, "group": "X2", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 7, "group": "X2", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 7, "group": "X2", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 7, "group": "X2", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 7, "group": "X2", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 8, "group": "X2", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 8, "group": "X2", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 8, "group": "X2", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 8, "group": "X2", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 9, "group": "X2", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 9, "group": "X2", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 9, "group": "X2", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 9, "group": "X2", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 10, "group": "X2", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 10, "group": "X2", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 10, "group": "X2", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 10, "group": "X2", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 11, "group": "X2", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 11, "group": "X2", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 11, "group": "X2", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 11, "group": "X2", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 12, "group": "X2", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 12, "group": "X2", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 12, "group": "X2", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 12, "group": "X2", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 13, "group": "X2", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 13, "group": "X2", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 13, "group": "X2", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 13, "group": "X2", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 14, "group": "X2", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 14, "group": "X2", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 14, "group": "X2", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 14, "group": "X2", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 15, "group": "X2", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 15, "group": "X2", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 15, "group": "X2", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 15, "group": "X2", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 16, "group": "X2", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 16, "group": "X2", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 16, "group": "X2", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 16, "group": "X2", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 17, "group": "X2", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 17, "group": "X2", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 17, "group": "X2", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 17, "group": "X2", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 18, "group": "X2", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 18, "group": "X2", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 18, "group": "X2", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 18, "group": "X2", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 19, "group": "X2", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 19, "group": "X2", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 19, "group": "X2", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 19, "group": "X2", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 20, "group": "X2", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 20, "group": "X2", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 20, "group": "X2", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 20, "group": "X2", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 21, "group": "X2", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 21, "group": "X2", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 21, "group": "X2", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 21, "group": "X2", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 22, "group": "X2", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 22, "group": "X2", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 22, "group": "X2", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 22, "group": "X2", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 23, "group": "X2", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 23, "group": "X2", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 23, "group": "X2", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 23, "group": "X2", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 24, "group": "X2", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 24, "group": "X2", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 24, "group": "X2", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 24, "group": "X2", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 25, "group": "X2", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 25, "group": "X2", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 25, "group": "X2", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 25, "group": "X2", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 26, "group": "X2", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 26, "group": "X2", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 26, "group": "X2", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 26, "group": "X2", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 27, "group": "X2", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 27, "group": "X2", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 27, "group": "X2", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 27, "group": "X2", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 28, "group": "X2", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 28, "group": "X2", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 28, "group": "X2", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 28, "group": "X2", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 29, "group": "X2", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 29, "group": "X2", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 29, "group": "X2", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 29, "group": "X2", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 30, "group": "X2", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 30, "group": "X2", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 30, "group": "X2", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "seed": 30, "group": "X2", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 1, "group": "X3", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 1, "group": "X3", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 1, "group": "X3", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 1, "group": "X3", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 2, "group": "X3", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 2, "group": "X3", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 2, "group": "X3", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 2, "group": "X3", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 3, "group": "X3", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 3, "group": "X3", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 3, "group": "X3", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 3, "group": "X3", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 4, "group": "X3", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 4, "group": "X3", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 4, "group": "X3", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 4, "group": "X3", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 5, "group": "X3", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 5, "group": "X3", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 5, "group": "X3", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 5, "group": "X3", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 6, "group": "X3", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 6, "group": "X3", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 6, "group": "X3", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 6, "group": "X3", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 7, "group": "X3", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 7, "group": "X3", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 7, "group": "X3", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 7, "group": "X3", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 8, "group": "X3", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 8, "group": "X3", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 8, "group": "X3", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 8, "group": "X3", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 9, "group": "X3", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 9, "group": "X3", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 9, "group": "X3", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 9, "group": "X3", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 10, "group": "X3", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 10, "group": "X3", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 10, "group": "X3", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 10, "group": "X3", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 11, "group": "X3", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 11, "group": "X3", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 11, "group": "X3", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 11, "group": "X3", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 12, "group": "X3", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 12, "group": "X3", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 12, "group": "X3", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 12, "group": "X3", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 13, "group": "X3", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 13, "group": "X3", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 13, "group": "X3", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 13, "group": "X3", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 14, "group": "X3", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 14, "group": "X3", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 14, "group": "X3", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 14, "group": "X3", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 15, "group": "X3", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 15, "group": "X3", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 15, "group": "X3", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 15, "group": "X3", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 16, "group": "X3", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 16, "group": "X3", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 16, "group": "X3", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 16, "group": "X3", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 17, "group": "X3", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 17, "group": "X3", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 17, "group": "X3", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 17, "group": "X3", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 18, "group": "X3", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 18, "group": "X3", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 18, "group": "X3", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 18, "group": "X3", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 19, "group": "X3", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 19, "group": "X3", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 19, "group": "X3", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 19, "group": "X3", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 20, "group": "X3", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 20, "group": "X3", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 20, "group": "X3", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 20, "group": "X3", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 21, "group": "X3", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 21, "group": "X3", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 21, "group": "X3", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 21, "group": "X3", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 22, "group": "X3", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 22, "group": "X3", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 22, "group": "X3", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 22, "group": "X3", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 23, "group": "X3", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 23, "group": "X3", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 23, "group": "X3", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 23, "group": "X3", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 24, "group": "X3", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 24, "group": "X3", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 24, "group": "X3", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 24, "group": "X3", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 25, "group": "X3", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 25, "group": "X3", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 25, "group": "X3", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 25, "group": "X3", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 26, "group": "X3", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 26, "group": "X3", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 26, "group": "X3", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 26, "group": "X3", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 27, "group": "X3", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 27, "group": "X3", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 27, "group": "X3", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 27, "group": "X3", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 28, "group": "X3", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 28, "group": "X3", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 28, "group": "X3", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 28, "group": "X3", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 29, "group": "X3", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 29, "group": "X3", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 29, "group": "X3", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 29, "group": "X3", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 30, "group": "X3", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 30, "group": "X3", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 30, "group": "X3", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 30, "group": "X3", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 1, "group": "X4", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 1, "group": "X4", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 1, "group": "X4", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 1, "group": "X4", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 2, "group": "X4", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 2, "group": "X4", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 2, "group": "X4", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 2, "group": "X4", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 3, "group": "X4", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 3, "group": "X4", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 3, "group": "X4", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 3, "group": "X4", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 4, "group": "X4", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 4, "group": "X4", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 4, "group": "X4", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 4, "group": "X4", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 5, "group": "X4", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 5, "group": "X4", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 5, "group": "X4", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 5, "group": "X4", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 6, "group": "X4", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 6, "group": "X4", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 6, "group": "X4", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 6, "group": "X4", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 7, "group": "X4", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 7, "group": "X4", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 7, "group": "X4", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 7, "group": "X4", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 8, "group": "X4", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 8, "group": "X4", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 8, "group": "X4", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 8, "group": "X4", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 9, "group": "X4", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 9, "group": "X4", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 9, "group": "X4", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 9, "group": "X4", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 10, "group": "X4", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 10, "group": "X4", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 10, "group": "X4", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 10, "group": "X4", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 11, "group": "X4", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 11, "group": "X4", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 11, "group": "X4", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 11, "group": "X4", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 12, "group": "X4", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 12, "group": "X4", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 12, "group": "X4", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 12, "group": "X4", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 13, "group": "X4", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 13, "group": "X4", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 13, "group": "X4", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 13, "group": "X4", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 14, "group": "X4", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 14, "group": "X4", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 14, "group": "X4", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 14, "group": "X4", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 15, "group": "X4", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 15, "group": "X4", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 15, "group": "X4", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 15, "group": "X4", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 16, "group": "X4", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 16, "group": "X4", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 16, "group": "X4", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 16, "group": "X4", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 17, "group": "X4", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 17, "group": "X4", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 17, "group": "X4", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 17, "group": "X4", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 18, "group": "X4", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 18, "group": "X4", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 18, "group": "X4", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 18, "group": "X4", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 19, "group": "X4", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 19, "group": "X4", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 19, "group": "X4", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 19, "group": "X4", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 20, "group": "X4", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 20, "group": "X4", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 20, "group": "X4", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 20, "group": "X4", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 21, "group": "X4", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 21, "group": "X4", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 21, "group": "X4", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 21, "group": "X4", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 22, "group": "X4", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 22, "group": "X4", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 22, "group": "X4", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 22, "group": "X4", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 23, "group": "X4", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 23, "group": "X4", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 23, "group": "X4", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 23, "group": "X4", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 24, "group": "X4", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 24, "group": "X4", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 24, "group": "X4", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 24, "group": "X4", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 25, "group": "X4", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 25, "group": "X4", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 25, "group": "X4", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 25, "group": "X4", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 26, "group": "X4", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 26, "group": "X4", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 26, "group": "X4", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 26, "group": "X4", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 27, "group": "X4", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 27, "group": "X4", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 27, "group": "X4", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 27, "group": "X4", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 28, "group": "X4", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 28, "group": "X4", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 28, "group": "X4", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 28, "group": "X4", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 29, "group": "X4", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 29, "group": "X4", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 29, "group": "X4", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 29, "group": "X4", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 30, "group": "X4", "range_m": 100}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 30, "group": "X4", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 30, "group": "X4", "range_m": 275}
+{"road": "desert", "q": 900, "pen": 0.3, "spacing_km": 10, "radio": "ble", "seed": 30, "group": "X4", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 1, "group": "X8", "range_m": 100}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 1, "group": "X8", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 1, "group": "X8", "range_m": 275}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 1, "group": "X8", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 2, "group": "X8", "range_m": 100}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 2, "group": "X8", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 2, "group": "X8", "range_m": 275}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 2, "group": "X8", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 3, "group": "X8", "range_m": 100}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 3, "group": "X8", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 3, "group": "X8", "range_m": 275}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 3, "group": "X8", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 4, "group": "X8", "range_m": 100}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 4, "group": "X8", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 4, "group": "X8", "range_m": 275}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 4, "group": "X8", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 5, "group": "X8", "range_m": 100}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 5, "group": "X8", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 5, "group": "X8", "range_m": 275}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 5, "group": "X8", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 6, "group": "X8", "range_m": 100}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 6, "group": "X8", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 6, "group": "X8", "range_m": 275}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 6, "group": "X8", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 7, "group": "X8", "range_m": 100}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 7, "group": "X8", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 7, "group": "X8", "range_m": 275}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 7, "group": "X8", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 8, "group": "X8", "range_m": 100}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 8, "group": "X8", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 8, "group": "X8", "range_m": 275}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 8, "group": "X8", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 9, "group": "X8", "range_m": 100}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 9, "group": "X8", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 9, "group": "X8", "range_m": 275}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 9, "group": "X8", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 10, "group": "X8", "range_m": 100}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 10, "group": "X8", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 10, "group": "X8", "range_m": 275}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 10, "group": "X8", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 11, "group": "X8", "range_m": 100}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 11, "group": "X8", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 11, "group": "X8", "range_m": 275}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 11, "group": "X8", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 12, "group": "X8", "range_m": 100}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 12, "group": "X8", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 12, "group": "X8", "range_m": 275}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 12, "group": "X8", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 13, "group": "X8", "range_m": 100}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 13, "group": "X8", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 13, "group": "X8", "range_m": 275}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 13, "group": "X8", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 14, "group": "X8", "range_m": 100}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 14, "group": "X8", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 14, "group": "X8", "range_m": 275}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 14, "group": "X8", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 15, "group": "X8", "range_m": 100}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 15, "group": "X8", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 15, "group": "X8", "range_m": 275}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 15, "group": "X8", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 16, "group": "X8", "range_m": 100}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 16, "group": "X8", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 16, "group": "X8", "range_m": 275}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 16, "group": "X8", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 17, "group": "X8", "range_m": 100}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 17, "group": "X8", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 17, "group": "X8", "range_m": 275}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 17, "group": "X8", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 18, "group": "X8", "range_m": 100}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 18, "group": "X8", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 18, "group": "X8", "range_m": 275}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 18, "group": "X8", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 19, "group": "X8", "range_m": 100}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 19, "group": "X8", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 19, "group": "X8", "range_m": 275}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 19, "group": "X8", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 20, "group": "X8", "range_m": 100}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 20, "group": "X8", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 20, "group": "X8", "range_m": 275}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 20, "group": "X8", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 21, "group": "X8", "range_m": 100}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 21, "group": "X8", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 21, "group": "X8", "range_m": 275}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 21, "group": "X8", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 22, "group": "X8", "range_m": 100}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 22, "group": "X8", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 22, "group": "X8", "range_m": 275}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 22, "group": "X8", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 23, "group": "X8", "range_m": 100}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 23, "group": "X8", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 23, "group": "X8", "range_m": 275}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 23, "group": "X8", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 24, "group": "X8", "range_m": 100}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 24, "group": "X8", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 24, "group": "X8", "range_m": 275}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 24, "group": "X8", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 25, "group": "X8", "range_m": 100}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 25, "group": "X8", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 25, "group": "X8", "range_m": 275}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 25, "group": "X8", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 26, "group": "X8", "range_m": 100}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 26, "group": "X8", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 26, "group": "X8", "range_m": 275}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 26, "group": "X8", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 27, "group": "X8", "range_m": 100}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 27, "group": "X8", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 27, "group": "X8", "range_m": 275}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 27, "group": "X8", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 28, "group": "X8", "range_m": 100}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 28, "group": "X8", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 28, "group": "X8", "range_m": 275}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 28, "group": "X8", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 29, "group": "X8", "range_m": 100}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 29, "group": "X8", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 29, "group": "X8", "range_m": 275}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 29, "group": "X8", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 30, "group": "X8", "range_m": 100}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 30, "group": "X8", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 30, "group": "X8", "range_m": 275}
+{"road": "urban", "q": 900, "pen": 0.3, "spacing_km": 5, "radio": "ble", "seed": 30, "group": "X8", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 1, "group": "X9", "range_m": 100}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 1, "group": "X9", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 1, "group": "X9", "range_m": 275}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 1, "group": "X9", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 2, "group": "X9", "range_m": 100}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 2, "group": "X9", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 2, "group": "X9", "range_m": 275}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 2, "group": "X9", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 3, "group": "X9", "range_m": 100}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 3, "group": "X9", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 3, "group": "X9", "range_m": 275}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 3, "group": "X9", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 4, "group": "X9", "range_m": 100}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 4, "group": "X9", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 4, "group": "X9", "range_m": 275}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 4, "group": "X9", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 5, "group": "X9", "range_m": 100}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 5, "group": "X9", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 5, "group": "X9", "range_m": 275}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 5, "group": "X9", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 6, "group": "X9", "range_m": 100}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 6, "group": "X9", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 6, "group": "X9", "range_m": 275}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 6, "group": "X9", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 7, "group": "X9", "range_m": 100}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 7, "group": "X9", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 7, "group": "X9", "range_m": 275}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 7, "group": "X9", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 8, "group": "X9", "range_m": 100}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 8, "group": "X9", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 8, "group": "X9", "range_m": 275}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 8, "group": "X9", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 9, "group": "X9", "range_m": 100}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 9, "group": "X9", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 9, "group": "X9", "range_m": 275}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 9, "group": "X9", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 10, "group": "X9", "range_m": 100}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 10, "group": "X9", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 10, "group": "X9", "range_m": 275}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 10, "group": "X9", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 11, "group": "X9", "range_m": 100}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 11, "group": "X9", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 11, "group": "X9", "range_m": 275}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 11, "group": "X9", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 12, "group": "X9", "range_m": 100}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 12, "group": "X9", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 12, "group": "X9", "range_m": 275}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 12, "group": "X9", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 13, "group": "X9", "range_m": 100}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 13, "group": "X9", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 13, "group": "X9", "range_m": 275}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 13, "group": "X9", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 14, "group": "X9", "range_m": 100}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 14, "group": "X9", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 14, "group": "X9", "range_m": 275}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 14, "group": "X9", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 15, "group": "X9", "range_m": 100}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 15, "group": "X9", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 15, "group": "X9", "range_m": 275}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 15, "group": "X9", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 16, "group": "X9", "range_m": 100}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 16, "group": "X9", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 16, "group": "X9", "range_m": 275}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 16, "group": "X9", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 17, "group": "X9", "range_m": 100}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 17, "group": "X9", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 17, "group": "X9", "range_m": 275}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 17, "group": "X9", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 18, "group": "X9", "range_m": 100}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 18, "group": "X9", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 18, "group": "X9", "range_m": 275}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 18, "group": "X9", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 19, "group": "X9", "range_m": 100}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 19, "group": "X9", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 19, "group": "X9", "range_m": 275}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 19, "group": "X9", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 20, "group": "X9", "range_m": 100}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 20, "group": "X9", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 20, "group": "X9", "range_m": 275}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 20, "group": "X9", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 21, "group": "X9", "range_m": 100}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 21, "group": "X9", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 21, "group": "X9", "range_m": 275}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 21, "group": "X9", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 22, "group": "X9", "range_m": 100}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 22, "group": "X9", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 22, "group": "X9", "range_m": 275}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 22, "group": "X9", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 23, "group": "X9", "range_m": 100}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 23, "group": "X9", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 23, "group": "X9", "range_m": 275}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 23, "group": "X9", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 24, "group": "X9", "range_m": 100}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 24, "group": "X9", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 24, "group": "X9", "range_m": 275}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 24, "group": "X9", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 25, "group": "X9", "range_m": 100}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 25, "group": "X9", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 25, "group": "X9", "range_m": 275}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 25, "group": "X9", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 26, "group": "X9", "range_m": 100}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 26, "group": "X9", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 26, "group": "X9", "range_m": 275}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 26, "group": "X9", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 27, "group": "X9", "range_m": 100}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 27, "group": "X9", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 27, "group": "X9", "range_m": 275}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 27, "group": "X9", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 28, "group": "X9", "range_m": 100}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 28, "group": "X9", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 28, "group": "X9", "range_m": 275}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 28, "group": "X9", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 29, "group": "X9", "range_m": 100}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 29, "group": "X9", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 29, "group": "X9", "range_m": 275}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 29, "group": "X9", "range_m": 275, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 30, "group": "X9", "range_m": 100}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 30, "group": "X9", "range_m": 100, "hop_limit": 1}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 30, "group": "X9", "range_m": 275}
+{"road": "urban", "q": 300, "pen": 0.1, "spacing_km": 5, "radio": "ble", "seed": 30, "group": "X9", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 1, "group": "X11", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 1, "group": "X11", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 1, "group": "X11", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 1, "group": "X11", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 2, "group": "X11", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 2, "group": "X11", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 2, "group": "X11", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 2, "group": "X11", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 3, "group": "X11", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 3, "group": "X11", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 3, "group": "X11", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 3, "group": "X11", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 4, "group": "X11", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 4, "group": "X11", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 4, "group": "X11", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 4, "group": "X11", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 5, "group": "X11", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 5, "group": "X11", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 5, "group": "X11", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 5, "group": "X11", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 6, "group": "X11", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 6, "group": "X11", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 6, "group": "X11", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 6, "group": "X11", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 7, "group": "X11", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 7, "group": "X11", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 7, "group": "X11", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 7, "group": "X11", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 8, "group": "X11", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 8, "group": "X11", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 8, "group": "X11", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 8, "group": "X11", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 9, "group": "X11", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 9, "group": "X11", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 9, "group": "X11", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 9, "group": "X11", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 10, "group": "X11", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 10, "group": "X11", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 10, "group": "X11", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 10, "group": "X11", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 11, "group": "X11", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 11, "group": "X11", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 11, "group": "X11", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 11, "group": "X11", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 12, "group": "X11", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 12, "group": "X11", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 12, "group": "X11", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 12, "group": "X11", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 13, "group": "X11", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 13, "group": "X11", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 13, "group": "X11", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 13, "group": "X11", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 14, "group": "X11", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 14, "group": "X11", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 14, "group": "X11", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 14, "group": "X11", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 15, "group": "X11", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 15, "group": "X11", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 15, "group": "X11", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 15, "group": "X11", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 16, "group": "X11", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 16, "group": "X11", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 16, "group": "X11", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 16, "group": "X11", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 17, "group": "X11", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 17, "group": "X11", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 17, "group": "X11", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 17, "group": "X11", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 18, "group": "X11", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 18, "group": "X11", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 18, "group": "X11", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 18, "group": "X11", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 19, "group": "X11", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 19, "group": "X11", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 19, "group": "X11", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 19, "group": "X11", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 20, "group": "X11", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 20, "group": "X11", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 20, "group": "X11", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 20, "group": "X11", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 21, "group": "X11", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 21, "group": "X11", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 21, "group": "X11", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 21, "group": "X11", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 22, "group": "X11", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 22, "group": "X11", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 22, "group": "X11", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 22, "group": "X11", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 23, "group": "X11", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 23, "group": "X11", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 23, "group": "X11", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 23, "group": "X11", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 24, "group": "X11", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 24, "group": "X11", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 24, "group": "X11", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 24, "group": "X11", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 25, "group": "X11", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 25, "group": "X11", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 25, "group": "X11", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 25, "group": "X11", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 26, "group": "X11", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 26, "group": "X11", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 26, "group": "X11", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 26, "group": "X11", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 27, "group": "X11", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 27, "group": "X11", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 27, "group": "X11", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 27, "group": "X11", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 28, "group": "X11", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 28, "group": "X11", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 28, "group": "X11", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 28, "group": "X11", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 29, "group": "X11", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 29, "group": "X11", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 29, "group": "X11", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 29, "group": "X11", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 30, "group": "X11", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 30, "group": "X11", "range_m": 100, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 30, "group": "X11", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "seed": 30, "group": "X11", "range_m": 275, "hop_limit": 1}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 1, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 1, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 1, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 1, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 2, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 2, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 2, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 2, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 3, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 3, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 3, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 3, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 4, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 4, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 4, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 4, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 5, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 5, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 5, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 5, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 6, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 6, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 6, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 6, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 7, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 7, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 7, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 7, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 8, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 8, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 8, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 8, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 9, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 9, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 9, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 9, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 10, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 10, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 10, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 10, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 11, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 11, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 11, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 11, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 12, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 12, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 12, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 12, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 13, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 13, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 13, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 13, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 14, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 14, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 14, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 14, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 15, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 15, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 15, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 15, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 16, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 16, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 16, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 16, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 17, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 17, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 17, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 17, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 18, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 18, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 18, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 18, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 19, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 19, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 19, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 19, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 20, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 20, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 20, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 20, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 21, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 21, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 21, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 21, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 22, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 22, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 22, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 22, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 23, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 23, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 23, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 23, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 24, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 24, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 24, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 24, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 25, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 25, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 25, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 25, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 26, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 26, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 26, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 26, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 27, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 27, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 27, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 27, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 28, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 28, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 28, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 28, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 29, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 29, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 29, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 29, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 30, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 30, "group": "X12", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 20, "seed": 30, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "long": true, "ttl": 900, "hop_limit": 1, "seed": 30, "group": "X12", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 1, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 1, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 1, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 1, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 2, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 2, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 2, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 2, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 3, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 3, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 3, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 3, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 4, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 4, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 4, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 4, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 5, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 5, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 5, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 5, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 6, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 6, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 6, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 6, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 7, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 7, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 7, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 7, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 8, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 8, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 8, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 8, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 9, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 9, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 9, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 9, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 10, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 10, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 10, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 10, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 11, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 11, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 11, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 11, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 12, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 12, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 12, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 12, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 13, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 13, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 13, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 13, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 14, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 14, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 14, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 14, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 15, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 15, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 15, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 15, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 16, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 16, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 16, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 16, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 17, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 17, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 17, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 17, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 18, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 18, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 18, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 18, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 19, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 19, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 19, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 19, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 20, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 20, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 20, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 20, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 21, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 21, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 21, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 21, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 22, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 22, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 22, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 22, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 23, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 23, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 23, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 23, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 24, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 24, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 24, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 24, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 25, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 25, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 25, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 25, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 26, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 26, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 26, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 26, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 27, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 27, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 27, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 27, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 28, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 28, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 28, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 28, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 29, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 29, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 29, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 29, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 30, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 30, "group": "X13", "range_m": 100}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 20, "seed": 30, "group": "X13", "range_m": 275}
+{"road": "desert", "q": 300, "pen": 0.1, "spacing_km": 10, "radio": "ble", "fleet_mult": 3, "long": true, "ttl": 900, "hop_limit": 1, "seed": 30, "group": "X13", "range_m": 275}

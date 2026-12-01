@@ -1,0 +1,4 @@
+<nodes>
+  <node id="D0" x="0" y="0" type="priority"/>
+  <node id="D1" x="50000" y="0" type="priority"/>
+</nodes>

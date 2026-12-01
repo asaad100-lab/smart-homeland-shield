@@ -1,0 +1,34 @@
+<additional>
+  <tlLogic id="U1" type="static" programID="shield" offset="84.3">
+    <phase duration="45" state="GGGG"/>
+    <phase duration="45" state="rrrr"/>
+  </tlLogic>
+  <tlLogic id="U2" type="static" programID="shield" offset="73.7">
+    <phase duration="45" state="GGGG"/>
+    <phase duration="45" state="rrrr"/>
+  </tlLogic>
+  <tlLogic id="U3" type="static" programID="shield" offset="79.7">
+    <phase duration="45" state="GGGG"/>
+    <phase duration="45" state="rrrr"/>
+  </tlLogic>
+  <tlLogic id="U4" type="static" programID="shield" offset="26.2">
+    <phase duration="45" state="GGGG"/>
+    <phase duration="45" state="rrrr"/>
+  </tlLogic>
+  <tlLogic id="U5" type="static" programID="shield" offset="14.9">
+    <phase duration="45" state="GGGG"/>
+    <phase duration="45" state="rrrr"/>
+  </tlLogic>
+  <tlLogic id="U6" type="static" programID="shield" offset="46.1">
+    <phase duration="45" state="GGGG"/>
+    <phase duration="45" state="rrrr"/>
+  </tlLogic>
+  <tlLogic id="U7" type="static" programID="shield" offset="71.1">
+    <phase duration="45" state="GGGG"/>
+    <phase duration="45" state="rrrr"/>
+  </tlLogic>
+  <tlLogic id="U8" type="static" programID="shield" offset="35.8">
+    <phase duration="45" state="GGGG"/>
+    <phase duration="45" state="rrrr"/>
+  </tlLogic>
+</additional>

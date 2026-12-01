@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-11-30T09:01:10.013533+02:00 by Eclipse SUMO netconvert 1.28.0
+<netconvertConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/netconvertConfiguration.xsd">
+
+    <input>
+        <node-files value="/home/sandbox/shield/sumo/nets/rural/rural.nod.xml"/>
+        <edge-files value="/home/sandbox/shield/sumo/nets/rural/rural.edg.xml"/>
+    </input>
+
+    <output>
+        <output-file value="/home/sandbox/shield/sumo/nets/rural/rural.net.xml"/>
+    </output>
+
+    <processing>
+        <geometry.remove value="false"/>
+    </processing>
+
+    <junctions>
+        <no-internal-links value="true"/>
+        <no-turnarounds value="true"/>
+        <junctions.corner-detail value="0"/>
+    </junctions>
+
+</netconvertConfiguration>
+-->
+
+<net version="1.20" limitTurnSpeed="5.50" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/net_file.xsd">
+
+    <location netOffset="0.00,0.00" convBoundary="0.00,0.00,30000.00,0.00" origBoundary="0.00,0.00,30000.00,0.00" projParameter="!"/>
+
+    <edge id="E0" from="R0" to="R1" priority="1">
+        <lane id="E0_0" index="0" speed="25.00" length="30000.00" shape="0.00,-1.60 30000.00,-1.60"/>
+    </edge>
+    <edge id="E1" from="R1" to="R0" priority="1">
+        <lane id="E1_0" index="0" speed="25.00" length="30000.00" shape="30000.00,1.60 0.00,1.60"/>
+    </edge>
+
+    <junction id="R0" type="dead_end" x="0.00" y="0.00" incLanes="E1_0" intLanes="" shape="0.00,0.00 0.00,3.20 0.00,0.00"/>
+    <junction id="R1" type="dead_end" x="30000.00" y="0.00" incLanes="E0_0" intLanes="" shape="30000.00,0.00 30000.00,-3.20 30000.00,0.00"/>
+
+</net>

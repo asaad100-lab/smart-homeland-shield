@@ -1,0 +1,196 @@
+=== Sections 4.2-4.6: baselines on the nine independent cells (540 runs per arm)
+paired runs per arm: 540
+P            delivery 90.6 [88.1, 93.0]  first-delivery delay median 17.3 IQR [1.3, 50.8]
+epidemic     delivery 90.8 [88.4, 93.1]  P-arm -0.28 [-1.02, +0.46]  tx ratio 0.82 [0.81, 0.84]  first-delivery delay median 13.9 IQR [0.7, 48.0]
+snw16        delivery 87.4 [84.6, 90.2]  P-arm +3.15 [+1.85, +4.63]  tx ratio 4.60 [4.29, 4.92]  first-delivery delay median 25.6 IQR [2.3, 59.0]
+snw8         delivery 87.2 [84.4, 90.0]  P-arm +3.33 [+1.94, +4.81]  tx ratio 6.27 [5.80, 6.77]  first-delivery delay median 26.1 IQR [2.4, 59.3]
+snw4         delivery 86.7 [83.8, 89.4]  P-arm +3.89 [+2.41, +5.56]  tx ratio 8.87 [8.15, 9.66]  first-delivery delay median 25.7 IQR [2.5, 59.4]
+source_only  delivery 69.0 [65.1, 72.7]  P-arm +21.57 [+18.24, +25.00]  tx ratio 2.95 [2.84, 3.08]  first-delivery delay median 30.7 IQR [2.4, 74.0]
+radio ble    P 90.56 source-only 67.22 P-source-only +23.33 [+18.52, +28.33] (n=270)
+radio subghz P 90.56 source-only 70.74 P-source-only +19.81 [+15.37, +24.44] (n=270)
+P            pairs served 34.0%  direct 29.3%  relayed 70.7%
+epidemic     pairs served 34.6%  direct 27.0%  relayed 73.0%
+snw4         pairs served 29.8%  direct 35.5%  relayed 64.5%
+snw8         pairs served 30.4%  direct 34.7%  relayed 65.3%
+snw16        pairs served 30.4%  direct 34.7%  relayed 65.3%
+source_only  pairs served 18.6%  direct 100.0%  relayed 0.0%
+per-cell P / source-only / epidemic delivery (%), by radio
+  X1   ble    P  93.3  src  60.0  epi  93.3
+  X1   subghz P 100.0  src  98.3  epi 100.0
+  X2   ble    P  73.3  src  60.0  epi  73.3
+  X2   subghz P 100.0  src  80.0  epi 100.0
+  X3   ble    P 100.0  src  76.7  epi 100.0
+  X3   subghz P  85.0  src  65.0  epi  85.0
+  X4   ble    P  83.3  src  40.0  epi  83.3
+  X4   subghz P  68.3  src  35.0  epi  70.0
+  X8   ble    P 100.0  src  63.3  epi 100.0
+  X8   subghz P  81.7  src  43.3  epi  81.7
+  X9   ble    P  85.0  src  61.7  epi  86.7
+  X9   subghz P  95.0  src  65.0  epi  96.7
+  X11  ble    P  80.0  src  43.3  epi  80.0
+  X11  subghz P  85.0  src  50.0  epi  85.0
+  X12  ble    P 100.0  src 100.0  epi 100.0
+  X12  subghz P 100.0  src 100.0  epi 100.0
+  X13  ble    P 100.0  src 100.0  epi 100.0
+  X13  subghz P 100.0  src 100.0  epi 100.0
+
+=== Range sweep (BLE cells, R=100 vs 275)
+P            R=100 84.6  R=275 90.6  diff -5.93 [-8.70, -3.33] n=270   per-report median delay 26.1 -> 56.3 s
+source_only  R=100 63.1  R=275 67.2  diff -4.07 [-6.48, -2.04] n=270   per-report median delay 49.6 -> 58.4 s
+  X1   P R=100 88.3  R=275 93.3
+  X2   P R=100 73.3  R=275 73.3
+  X3   P R=100 85.0  R=275 100.0
+  X4   P R=100 66.7  R=275 83.3
+  X8   P R=100 96.7  R=275 100.0
+  X9   P R=100 73.3  R=275 85.0
+  X11  P R=100 78.3  R=275 80.0
+  X12  P R=100 100.0  R=275 100.0
+  X13  P R=100 100.0  R=275 100.0
+
+=== Section 3.5: duplicate cells (X5,X6,X7,X10 vs X1,X2,X3,X8)
+run pairs compared: 1440 (= 2880 runs), pairs with any difference: 0
+
+=== Section 4.8 / Table 7: cross-layer (k/n delivered reports, median delay s)
+  X1   py_shadow 56/60 d=58.2 | py_hardcut 56/60 d=60.8 | ns3 56/60 d=60.8 | veins 56/60 d=62.5
+  X2   py_shadow 44/60 d=53.8 | py_hardcut 44/60 d=55.2 | ns3 44/60 d=54.5 | veins 44/60 d=55.9
+  X3   py_shadow 60/60 d=3.8 | py_hardcut 60/60 d=12.0 | ns3 60/60 d=17.4 | veins 59/60 d=27.1
+  X4   py_shadow 50/60 d=8.5 | py_hardcut 50/60 d=7.0 | ns3 50/60 d=9.7 | veins 50/60 d=14.1
+  X5   py_shadow 60/60 d=2.6 | py_hardcut 60/60 d=3.8 | ns3 60/60 d=0.5 | veins 60/60 d=0.4
+  X6   py_shadow 60/60 d=10.1 | py_hardcut 59/60 d=11.6 | ns3 60/60 d=0.7 | veins 60/60 d=0.7
+  X7   py_shadow 51/60 d=49.5 | py_hardcut 50/60 d=48.6 | ns3 60/60 d=0.4 | veins 60/60 d=0.4
+  X8   py_shadow 60/60 d=0.4 | py_hardcut 60/60 d=0.5 | ns3 60/60 d=1.7 | veins 60/60 d=1.7
+  X9   py_shadow 51/60 d=11.7 | py_hardcut 50/60 d=18.7 | ns3 50/60 d=22.1 | veins 50/60 d=18.6
+  X10  py_shadow 49/60 d=23.2 | py_hardcut 47/60 d=22.1 | ns3 60/60 d=0.4 | veins 60/60 d=0.7
+  X11  py_shadow 48/60 d=28.5 | py_hardcut 48/60 d=35.7 | ns3 48/60 d=35.1 | veins 48/60 d=37.9
+  X12  py_shadow 60/60 d=59.7 | py_hardcut 60/60 d=59.2 | ns3 60/60 d=58.9 | veins 60/60 d=59.0
+  X13  py_shadow 60/60 d=52.5 | py_hardcut 60/60 d=50.9 | ns3 60/60 d=50.7 | veins 60/60 d=51.8
+
+=== Section 4.7 / Table 6: full Python matrix (delivered/60, median delay s)
+  cells: 102  runs: 3060
+  ('E1', 'desert', 'ble', 1800, 0.1, 5, 120, 1, False, 0, 1, 10)  53/60 d=9.9
+  ('E1', 'desert', 'ble', 1800, 0.3, 5, 120, 1, False, 0, 1, 10)  60/60 d=1.3
+  ('E1', 'desert', 'ble', 1800, 0.6, 5, 120, 1, False, 0, 1, 10)  60/60 d=0.7
+  ('E1', 'desert', 'ble', 1800, 1.0, 5, 120, 1, False, 0, 1, 10)  60/60 d=0.7
+  ('E1', 'desert', 'ble', 300, 0.1, 5, 120, 1, False, 0, 1, 10)  56/60 d=58.2
+  ('E1', 'desert', 'ble', 300, 0.3, 5, 120, 1, False, 0, 1, 10)  58/60 d=25.1
+  ('E1', 'desert', 'ble', 300, 0.6, 5, 120, 1, False, 0, 1, 10)  58/60 d=17.2
+  ('E1', 'desert', 'ble', 300, 1.0, 5, 120, 1, False, 0, 1, 10)  60/60 d=3.6
+  ('E1', 'desert', 'ble', 900, 0.1, 5, 120, 1, False, 0, 1, 10)  54/60 d=41.7
+  ('E1', 'desert', 'ble', 900, 0.3, 5, 120, 1, False, 0, 1, 10)  60/60 d=3.8
+  ('E1', 'desert', 'ble', 900, 0.6, 5, 120, 1, False, 0, 1, 10)  60/60 d=2.3
+  ('E1', 'desert', 'ble', 900, 1.0, 5, 120, 1, False, 0, 1, 10)  60/60 d=1.2
+  ('E1', 'desert', 'subghz', 1800, 0.1, 5, 120, 1, False, 0, 1, 10)  52/60 d=24.0
+  ('E1', 'desert', 'subghz', 1800, 0.3, 5, 120, 1, False, 0, 1, 10)  43/60 d=56.8
+  ('E1', 'desert', 'subghz', 300, 0.1, 5, 120, 1, False, 0, 1, 10)  60/60 d=2.6
+  ('E1', 'desert', 'subghz', 300, 0.3, 5, 120, 1, False, 0, 1, 10)  60/60 d=12.8
+  ('E1', 'desert', 'subghz', 300, 0.6, 5, 120, 1, False, 0, 1, 10)  58/60 d=33.9
+  ('E1', 'desert', 'subghz', 300, 1.0, 5, 120, 1, False, 0, 1, 10)  59/60 d=37.8
+  ('E1', 'desert', 'subghz', 900, 0.1, 5, 120, 1, False, 0, 1, 10)  58/60 d=31.5
+  ('E1', 'desert', 'subghz', 900, 0.3, 5, 120, 1, False, 0, 1, 10)  51/60 d=49.5
+  ('E1', 'desert', 'subghz', 900, 0.6, 5, 120, 1, False, 0, 1, 10)  52/60 d=59.6
+  ('E1', 'desert', 'subghz', 900, 1.0, 5, 120, 1, False, 0, 1, 10)  50/60 d=54.2
+  ('E2', 'desert', 'ble', 1800, 0.3, 10, 120, 1, False, 0, 1, 10)  44/60 d=1.2
+  ('E2', 'desert', 'ble', 1800, 0.3, 2, 120, 1, False, 0, 1, 10)  60/60 d=0.4
+  ('E2', 'desert', 'ble', 1800, 0.3, 20, 120, 1, False, 0, 1, 10)  42/60 d=37.3
+  ('E2', 'desert', 'ble', 300, 0.3, 10, 120, 1, False, 0, 1, 10)  48/60 d=28.5
+  ('E2', 'desert', 'ble', 300, 0.3, 2, 120, 1, False, 0, 1, 10)  60/60 d=5.6
+  ('E2', 'desert', 'ble', 300, 0.3, 20, 120, 1, False, 0, 1, 10)  17/60 d=69.2
+  ('E2', 'desert', 'ble', 900, 0.3, 10, 120, 1, False, 0, 1, 10)  50/60 d=8.5
+  ('E2', 'desert', 'ble', 900, 0.3, 2, 120, 1, False, 0, 1, 10)  60/60 d=0.5
+  ('E2', 'desert', 'ble', 900, 0.3, 20, 120, 1, False, 0, 1, 10)  23/60 d=4.5
+  ('E2', 'desert', 'subghz', 300, 0.3, 10, 120, 1, False, 0, 1, 10)  51/60 d=22.0
+  ('E2', 'desert', 'subghz', 300, 0.3, 2, 120, 1, False, 0, 1, 10)  60/60 d=6.5
+  ('E2', 'desert', 'subghz', 300, 0.3, 20, 120, 1, False, 0, 1, 10)  25/60 d=37.8
+  ('E2', 'desert', 'subghz', 900, 0.3, 10, 120, 1, False, 0, 1, 10)  41/60 d=33.5
+  ('E2', 'desert', 'subghz', 900, 0.3, 2, 120, 1, False, 0, 1, 10)  60/60 d=13.2
+  ('E2', 'desert', 'subghz', 900, 0.3, 20, 120, 1, False, 0, 1, 10)  12/60 d=13.5
+  ('E3', 'desert', 'ble', 900, 0.3, 5, 120, 0.5, False, 0, 1, 10)  60/60 d=1.9
+  ('E3', 'desert', 'ble', 900, 0.3, 5, 120, 1, False, 0, 1, 20)  60/60 d=3.8
+  ('E3', 'desert', 'ble', 900, 0.3, 5, 120, 1, False, 0, 1, 5)  58/60 d=32.6
+  ('E3', 'desert', 'ble', 900, 0.3, 5, 120, 2, False, 0, 1, 10)  60/60 d=6.1
+  ('E3', 'desert', 'ble', 900, 0.3, 5, 120, 5, False, 0, 1, 10)  58/60 d=14.7
+  ('E3', 'desert', 'ble', 900, 0.3, 5, 300, 1, False, 0, 1, 10)  60/60 d=3.1
+  ('E3', 'desert', 'ble', 900, 0.3, 5, 60, 1, False, 0, 1, 10)  55/60 d=3.0
+  ('E3', 'desert', 'subghz', 900, 0.3, 5, 120, 0.5, False, 0, 1, 10)  50/60 d=59.4
+  ('E3', 'desert', 'subghz', 900, 0.3, 5, 120, 1, False, 0, 1, 20)  51/60 d=49.5
+  ('E3', 'desert', 'subghz', 900, 0.3, 5, 120, 1, False, 0, 1, 5)  50/60 d=52.8
+  ('E3', 'desert', 'subghz', 900, 0.3, 5, 120, 2, False, 0, 1, 10)  57/60 d=28.0
+  ('E3', 'desert', 'subghz', 900, 0.3, 5, 120, 5, False, 0, 1, 10)  60/60 d=4.3
+  ('E3', 'desert', 'subghz', 900, 0.3, 5, 300, 1, False, 0, 1, 10)  57/60 d=53.5
+  ('E3', 'desert', 'subghz', 900, 0.3, 5, 60, 1, False, 0, 1, 10)  37/60 d=44.1
+  ('E6r', 'rural', 'ble', 300, 0.3, 5, 120, 1, False, 0, 1, 10)  45/60 d=77.7
+  ('E6r', 'rural', 'ble', 900, 0.3, 5, 120, 1, False, 0, 1, 10)  53/60 d=50.8
+  ('E6r', 'rural', 'subghz', 300, 0.3, 5, 120, 1, False, 0, 1, 10)  53/60 d=19.1
+  ('E6r', 'rural', 'subghz', 900, 0.3, 5, 120, 1, False, 0, 1, 10)  32/60 d=64.2
+  ('E6u', 'urban', 'ble', 1800, 0.1, 5, 120, 1, False, 0, 1, 10)  60/60 d=1.6
+  ('E6u', 'urban', 'ble', 1800, 0.3, 5, 120, 1, False, 0, 1, 10)  60/60 d=0.6
+  ('E6u', 'urban', 'ble', 1800, 1.0, 5, 120, 1, False, 0, 1, 10)  60/60 d=0.5
+  ('E6u', 'urban', 'ble', 300, 0.1, 5, 120, 1, False, 0, 1, 10)  51/60 d=11.7
+  ('E6u', 'urban', 'ble', 300, 0.3, 5, 120, 1, False, 0, 1, 10)  55/60 d=1.7
+  ('E6u', 'urban', 'ble', 300, 1.0, 5, 120, 1, False, 0, 1, 10)  60/60 d=0.5
+  ('E6u', 'urban', 'ble', 900, 0.1, 5, 120, 1, False, 0, 1, 10)  58/60 d=0.6
+  ('E6u', 'urban', 'ble', 900, 0.3, 5, 120, 1, False, 0, 1, 10)  60/60 d=0.4
+  ('E6u', 'urban', 'ble', 900, 1.0, 5, 120, 1, False, 0, 1, 10)  60/60 d=0.3
+  ('E6u', 'urban', 'subghz', 1800, 0.1, 5, 120, 1, False, 0, 1, 10)  51/60 d=51.3
+  ('E6u', 'urban', 'subghz', 1800, 0.3, 5, 120, 1, False, 0, 1, 10)  44/60 d=46.9
+  ('E6u', 'urban', 'subghz', 300, 0.1, 5, 120, 1, False, 0, 1, 10)  57/60 d=8.4
+  ('E6u', 'urban', 'subghz', 300, 0.3, 5, 120, 1, False, 0, 1, 10)  46/60 d=17.5
+  ('E6u', 'urban', 'subghz', 300, 1.0, 5, 120, 1, False, 0, 1, 10)  46/60 d=28.0
+  ('E6u', 'urban', 'subghz', 900, 0.1, 5, 120, 1, False, 0, 1, 10)  56/60 d=11.7
+  ('E6u', 'urban', 'subghz', 900, 0.3, 5, 120, 1, False, 0, 1, 10)  49/60 d=23.2
+  ('E6u', 'urban', 'subghz', 900, 1.0, 5, 120, 1, False, 0, 1, 10)  45/60 d=40.4
+  ('M1', 'desert', 'ble', 300, 0.1, 10, 120, 1, False, 0, 2, 10)  50/60 d=46.5
+  ('M1', 'desert', 'ble', 300, 0.1, 10, 120, 1, False, 0, 3, 10)  48/60 d=28.5
+  ('M1', 'desert', 'ble', 300, 0.1, 5, 120, 1, False, 0, 2, 10)  60/60 d=55.3
+  ('M1', 'desert', 'ble', 300, 0.1, 5, 120, 1, False, 0, 3, 10)  58/60 d=25.1
+  ('M1', 'desert', 'ble', 900, 0.1, 5, 120, 1, False, 0, 2, 10)  58/60 d=19.6
+  ('M1', 'desert', 'ble', 900, 0.1, 5, 120, 1, False, 0, 3, 10)  60/60 d=3.8
+  ('M1', 'urban', 'ble', 300, 0.1, 5, 120, 1, False, 0, 2, 10)  56/60 d=5.6
+  ('M1', 'urban', 'ble', 300, 0.1, 5, 120, 1, False, 0, 3, 10)  55/60 d=1.7
+  ('M2', 'desert', 'ble', 300, 0.1, 10, 120, 1, False, 0, 1, 10)  44/60 d=37.5
+  ('M2', 'desert', 'ble', 300, 0.1, 10, 1800, 1, False, 0, 1, 20)  60/60 d=59.7
+  ('M2', 'desert', 'ble', 300, 0.1, 10, 900, 1, False, 0, 1, 10)  60/60 d=59.7
+  ('M2', 'desert', 'ble', 300, 0.1, 10, 900, 1, False, 0, 1, 20)  60/60 d=59.7
+  ('M2', 'desert', 'ble', 300, 0.1, 20, 120, 1, False, 0, 1, 10)  8/60 d=0.2
+  ('M2', 'desert', 'ble', 300, 0.1, 20, 1800, 1, False, 0, 1, 20)  60/60 d=197.4
+  ('M2', 'desert', 'ble', 300, 0.1, 20, 900, 1, False, 0, 1, 10)  60/60 d=197.4
+  ('M2', 'desert', 'ble', 300, 0.1, 20, 900, 1, False, 0, 1, 20)  60/60 d=197.4
+  ('M2', 'desert', 'ble', 900, 0.3, 20, 120, 1, False, 0, 1, 10)  32/60 d=29.4
+  ('M2', 'desert', 'ble', 900, 0.3, 20, 1800, 1, False, 0, 1, 20)  60/60 d=108.1
+  ('M2', 'desert', 'ble', 900, 0.3, 20, 900, 1, False, 0, 1, 10)  60/60 d=119.5
+  ('M2', 'desert', 'ble', 900, 0.3, 20, 900, 1, False, 0, 1, 20)  60/60 d=108.1
+  ('M3', 'desert', 'ble', 900, 0.3, 5, 120, 1, False, 3, 1, 10)  59/60 d=3.2
+  ('M3', 'desert', 'subghz', 900, 0.3, 5, 120, 1, False, 0, 1, 10)  51/60 d=49.5
+  ('M3', 'desert', 'subghz', 900, 0.3, 5, 120, 1, False, 3, 1, 10)  12/60 d=51.6
+  ('M3', 'desert', 'subghz', 900, 0.3, 5, 120, 1, True, 0, 1, 10)  59/60 d=25.6
+  ('M3', 'desert', 'subghz', 900, 0.3, 5, 120, 5, False, 0, 1, 10)  60/60 d=4.3
+  ('M3', 'desert', 'subghz', 900, 0.3, 5, 120, 5, True, 0, 1, 10)  60/60 d=1.1
+  ('M3', 'urban', 'ble', 900, 0.3, 5, 120, 1, False, 3, 1, 10)  60/60 d=0.4
+  ('M3', 'urban', 'subghz', 900, 0.3, 5, 120, 1, False, 3, 1, 10)  19/60 d=7.0
+  ('MC', 'desert', 'ble', 300, 0.1, 10, 900, 1, False, 0, 3, 20)  60/60 d=52.5
+  ('MC', 'desert', 'subghz', 300, 0.1, 10, 900, 5, True, 0, 3, 20)  60/60 d=1.0
+
+=== Section 4.9 / Table 8: hybrid (delivery to the centre)
+P            90.56 [87.04, 93.89]  median delay 26.9 IQR [1.6, 61.9]  tx/run 165.9
+epidemic     90.74 [87.22, 94.07]  median delay 25.2 IQR [1.2, 60.2]  tx/run 236.8  P-arm -0.19 [-0.56, +0.00]
+snw8         87.59 [83.52, 91.30]  median delay 44.0 IQR [8.6, 71.5]  tx/run 21.6  P-arm +2.96 [+1.11, +5.00]
+source_only  67.22 [61.67, 72.78]  median delay 50.2 IQR [10.5, 91.0]  tx/run 67.3  P-arm +23.33 [+18.52, +28.33]
+runs: 1080; runs where the beacon layer delivered but the centre did not (arm P): 0
+hybrid BLE layer equals single-radio BLE runs (delivery, delay) for P: 270 of 270
+
+=== Section 4.9: Sub-GHz contention cell (desert q=900 pen=0.3, 2 km spacing, 25 beacons)
+  P            runs 30 centre delivery 100.0%  uplink tx 259  deferrals 7  mean uplink wait 0.62 s  data tx/run 173.2
+  epidemic     runs 30 centre delivery 100.0%  uplink tx 267  deferrals 31  mean uplink wait 0.66 s  data tx/run 232.9
+  source_only  runs 30 centre delivery 100.0%  uplink tx 111  deferrals 0  mean uplink wait 0.60 s  data tx/run 63.7
+
+=== Section 4.10 / Table 9: Cairo, density 6, beacons every 2.5 km (480 runs)
+  R= 2 km beacons   3 vehicles  299 | P 63.3 Epi 63.3 S&W8 13.3 src 6.7 | P-src +56.7 [+40.0, +73.3] | P-Epi +0.0 [-5.0, +5.0] | tx ratio 0.54
+  R= 5 km beacons  12 vehicles 1591 | P 65.0 Epi 78.3 S&W8 13.3 src 3.3 | P-src +61.7 [+45.0, +78.3] | P-Epi -13.3 [-26.7, -1.7] | tx ratio 0.52
+  R=10 km beacons  63 vehicles 4180 | P 80.0 Epi 83.3 S&W8 20.0 src 8.3 | P-src +71.7 [+55.0, +86.7] | P-Epi -3.3 [-8.3, +0.0] | tx ratio 0.47
+  R=20 km beacons 196 vehicles 9355 | P 63.3 Epi 71.7 S&W8 6.7 src 0.0 | P-src +63.3 [+48.3, +78.3] | P-Epi -8.3 [-20.0, +1.7] | tx ratio 0.51
+
+=== Appendix A: Cairo, density 3, beacons every R/4 km (R=20 gave 0% for all arms and is not reported) (480 runs)
+  R= 2 km beacons  17 vehicles  149 | P 81.7 Epi 86.7 S&W8 58.3 src 31.7 | P-src +50.0 [+33.3, +66.7] | P-Epi -5.0 [-15.0, +3.3] | tx ratio 0.59
+  R= 5 km beacons  71 vehicles  798 | P 93.3 Epi 95.0 S&W8 75.0 src 45.0 | P-src +48.3 [+31.7, +65.0] | P-Epi -1.7 [-5.0, +0.0] | tx ratio 0.56
+  R=10 km beacons  63 vehicles 2102 | P 38.3 Epi 46.7 S&W8 13.3 src 3.3 | P-src +35.0 [+18.3, +51.7] | P-Epi -8.3 [-20.0, +1.7] | tx ratio 0.55
+  R=20 km beacons  40 vehicles 4678 | P 0.0 Epi 0.0 S&W8 0.0 src 0.0 | P-src +0.0 [+0.0, +0.0] | P-Epi +0.0 [+0.0, +0.0] | tx ratio 0.51

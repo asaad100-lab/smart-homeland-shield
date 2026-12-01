@@ -1,0 +1,20 @@
+<edges>
+  <edge id="F0" from="U0" to="U1" numLanes="2" speed="16.67" priority="1"/>
+  <edge id="B0" from="U1" to="U0" numLanes="2" speed="16.67" priority="1"/>
+  <edge id="F1" from="U1" to="U2" numLanes="2" speed="16.67" priority="1"/>
+  <edge id="B1" from="U2" to="U1" numLanes="2" speed="16.67" priority="1"/>
+  <edge id="F2" from="U2" to="U3" numLanes="2" speed="16.67" priority="1"/>
+  <edge id="B2" from="U3" to="U2" numLanes="2" speed="16.67" priority="1"/>
+  <edge id="F3" from="U3" to="U4" numLanes="2" speed="16.67" priority="1"/>
+  <edge id="B3" from="U4" to="U3" numLanes="2" speed="16.67" priority="1"/>
+  <edge id="F4" from="U4" to="U5" numLanes="2" speed="16.67" priority="1"/>
+  <edge id="B4" from="U5" to="U4" numLanes="2" speed="16.67" priority="1"/>
+  <edge id="F5" from="U5" to="U6" numLanes="2" speed="16.67" priority="1"/>
+  <edge id="B5" from="U6" to="U5" numLanes="2" speed="16.67" priority="1"/>
+  <edge id="F6" from="U6" to="U7" numLanes="2" speed="16.67" priority="1"/>
+  <edge id="B6" from="U7" to="U6" numLanes="2" speed="16.67" priority="1"/>
+  <edge id="F7" from="U7" to="U8" numLanes="2" speed="16.67" priority="1"/>
+  <edge id="B7" from="U8" to="U7" numLanes="2" speed="16.67" priority="1"/>
+  <edge id="F8" from="U8" to="U9" numLanes="2" speed="16.67" priority="1"/>
+  <edge id="B8" from="U9" to="U8" numLanes="2" speed="16.67" priority="1"/>
+</edges>
